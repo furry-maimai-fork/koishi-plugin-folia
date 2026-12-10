@@ -1,0 +1,35 @@
+{
+  "name": "koishi-plugin-folia",
+  "description": "Folia 云缓存查询插件：按歌名搜歌词舞台，多结果时发 QQ markdown 按钮供选择，选中后调用 shot 截图详情页",
+  "version": "1.0.0",
+  "main": "lib/index.js",
+  "typings": "lib/index.d.ts",
+  "files": [
+    "lib",
+    "src",
+    "scripts"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "probe": "node scripts/probe-folia.cjs",
+    "smoke": "node scripts/smoke-folia.cjs",
+    "test": "npm run build && npm run probe && npm run smoke"
+  },
+  "license": "MIT",
+  "keywords": [
+    "chatbot",
+    "koishi",
+    "plugin",
+    "folia",
+    "歌词"
+  ],
+  "contributors": [
+    "maimai993 <3544815113@qq.com>"
+  ],
+  "peerDependencies": {
+    "koishi": "^4.18.7"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3"
+  }
+}
